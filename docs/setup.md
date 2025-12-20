@@ -1,9 +1,8 @@
-# Setup Instructions
+# Setup Notes
 
-1. Wire Arduino UNO to MCP2515
-2. Install Arduino MCP_CAN library
-3. Upload TX firmware to node 1
-4. Upload RX firmware to node 2
-5. Open serial monitor (115200 baud)
-6. Observe TX OK and RX frames
+- MCP2515 modules use 8 MHz crystal
+- Bitrate configured to 500 kbps
+- ESP8266 GPIO15 (D8) caused CS issues
+- CS moved to GPIO5 (D1) for stable operation
+- Common ground between all boards is mandatory
 
